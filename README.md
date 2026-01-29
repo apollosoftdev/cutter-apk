@@ -1,18 +1,41 @@
 # cutter-apk
 
-Hi everyone 👋
+A utility tool for Android Package (APK) manipulation and analysis.
 
-We’re discussing how to handle delete operations in our API.
+## Overview
 
-Currently, we’re considering using a soft delete approach (e.g. deletedAt or isDeleted flag) instead of permanently removing records. The main concerns are:
+cutter-apk is designed to help developers and security researchers work with Android APK files, providing tools for inspection, modification, and analysis of Android applications.
 
-Data recovery
+## Features
 
-Avoiding accidental data loss
+- APK file inspection and analysis
+- Package manipulation capabilities
+- Developer and security research friendly
 
-Keeping query logic clean
+## Installation
 
-For those who’ve implemented this before, what’s the recommended approach?
-Are there any pitfalls we should be aware of?
+```bash
+git clone https://github.com/apollosoftdev/cutter-apk.git
+cd cutter-apk
+```
 
-Thanks in advance!
+## Usage
+
+*Coming soon - Development in progress*
+
+## Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request.
+
+## License
+
+This project is open source and available for educational and research purposes.
+
+## Author
+
+**apollosoftdev**
+Contact: rickydelarosa0308@gmail.com
+
+## Disclaimer
+
+This tool is intended for educational purposes and authorized security testing only. Users are responsible for complying with applicable laws and regulations.
