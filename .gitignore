@@ -1,0 +1,103 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.manifest
+*.spec
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+pytest_debug.log
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# APK & Android Files
+*.apk
+*.aab
+*.dex
+*.class
+*.ap_
+*.aab
+decompiled/
+extracted/
+output/
+temp/
+tmp/
+
+# Java
+*.jar
+*.war
+*.ear
+hs_err_pid*
+
+# Logs
+*.log
+logs/
+
+# System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Credentials & Secrets
+*.pem
+*.key
+*.keystore
+*.jks
+credentials.json
+secrets.json
+.env
+.env.local
+
+# Testing
+test_output/
+test_apks/
+samples/
+
+# Backup files
+*.bak
+*.backup
+*.old
+*~
