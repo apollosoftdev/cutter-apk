@@ -39,3 +39,6 @@ Contact: rickydelarosa0308@gmail.com
 ## Disclaimer
 
 This tool is intended for educational purposes and authorized security testing only. Users are responsible for complying with applicable laws and regulations.
+
+## Copyright
+@copyright 2026
